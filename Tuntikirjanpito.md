@@ -18,4 +18,4 @@
 10.05.2017 | 2h  | Testattu bootswatchin teemoja ja otettu sellainen käyttöön
 11.05.2017 | 5h  | Pähkäilty kuumeisesti many-to-many toiminnallisuuden kanssa ja viimein toimii
 12.05.2017 | 6h  | Otettu käyttöön kaikenlaista kaunistusta ja säädetty jqueryn ja turbolinksin kanssa
-14.06.2017 | 3h  | Tehty lisää testejä ja korjattu puolitiehen jääneitä ominaisuuksia
+14.05.2017 | 7h  | Tehty lisää testejä, korjattu väärin toimivia ominaisuuksia ja siistitty lomakkeita
