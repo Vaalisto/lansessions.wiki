@@ -6,3 +6,5 @@ Ohjelman avulla voidaan pitää kirjaa erilaisista videopeleistä, antaa niille 
 [Datamalli](Datamalli)
 
 [Tuntikirjanpito](Tuntikirjanpito)
+
+[Testausraportti](Testausraportti)
