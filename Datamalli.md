@@ -1,1 +1,1 @@
-![Datamalli](https://github.com/Vaalisto/lansessions/doc/datamalli.png)
+![](https://github.com/Vaalisto/lansessions/blob/master/doc/datamalli.png)
