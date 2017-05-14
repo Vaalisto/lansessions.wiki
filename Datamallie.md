@@ -1,0 +1,1 @@
+[[https://github.com/Vaalisto/lansessions/doc/datamalli.png]]
